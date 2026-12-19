@@ -1,4 +1,4 @@
-/* Fairooz Rubayet — portfolio interactions (vanilla JS, no deps) */
+/* Fairooz Rubayet, portfolio interactions (vanilla JS, no deps) */
 (function () {
   "use strict";
   var reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -173,7 +173,7 @@
       }
       if (!message) { problems.push("please write a short message"); }
       if (problems.length) {
-        errorBox.textContent = "Almost there — " + problems.join(", ") + ".";
+        errorBox.textContent = "Almost there, " + problems.join(", ") + ".";
         errorBox.hidden = false;
         return;
       }
@@ -181,7 +181,7 @@
       var subject = encodeURIComponent(
         "Portfolio enquiry from " + name);
       var body = encodeURIComponent(
-        message + "\n\n— " + name + " (" + email + ")");
+        message + "\n\n, " + name + " (" + email + ")");
       window.location.href =
         "mailto:ajmfairoozrubay@gmail.com?subject=" + subject + "&body=" + body;
     });
